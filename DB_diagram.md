@@ -102,6 +102,8 @@
 | 留言使用者 (comment_user) | INT | 外鍵，連接 user(user_id) |
 | 留言時間 (comment_time) | TIMESTAMP | |
 
+[ER-model](https://dbdiagram.io/home)
+
 ```
 Table identity {
     identity_id SERIAL [pk]
