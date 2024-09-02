@@ -201,3 +201,7 @@ Ref: department.graduation_requirement_id > graduation_requirement.id
 Ref: graduation_requirement.year_id > year.year_id
 
 ```
+
+### ER-Model
+
+[Tool:pgModeler](https://pgmodeler.io/screenshots)
