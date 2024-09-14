@@ -2,7 +2,7 @@ Welcome to the thu-senior-project [東海小幫手] wiki!
 
 # 目標
 * 開源
-* 可被複製 [清大小幫手]
+* 可被複製 [清大小幫手]、[成大小幫手] ....
 * 微服務 [micro service and micro repo]
 
 #參考對象
