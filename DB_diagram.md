@@ -63,13 +63,14 @@
 | 外系選修 | SMALLINT | |
 | 學年 | INT | 外鍵，連接 year(year_department) |
 
-### 討論表 (discuss table) [討論區]
+### 討論表 (discuss board table) [討論區]
 
 | 名稱 | 資料型態 | 說明 |
 | --- | --- | --- |
-| 討論課程編號 (discuss_id) | SERIAL INT | 主鍵 |
-| 討論標題 (discuss_topic) | VARCHAR(50) | |
-| 討論內容 (discuss_text) | VARCHAR(50) | |
+| 討論課程編號 (id) | SERIAL INT | 主鍵 |
+| 作者(author)| INT | 外鍵 user(user_id) |
+| 討論標題 (topic) | VARCHAR(50) | |
+| 討論內容 (text_content) | VARCHAR(50) | |
 | 圖片網址 | TEXT[] | |
 | 評分分數 (rate) | INT | |
 | 發布時間 (post_time) | TIMESTAMP | |
