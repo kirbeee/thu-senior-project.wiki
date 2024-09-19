@@ -39,21 +39,21 @@
 | 討論版 (course_discuss) | INT | 外鍵，連接討論區(討論課程編號) |
 | 考古題 (course_examination) | VARCHAR(50) | 外鍵，連接考古題 |
 
-### 考古題表 (exam table)
+### 考古題表 (exam table) [討論]
 
 | 名稱 | 資料型態 | 說明 |
 | --- | --- | --- |
 | 考古題科目 (exam_subject) | INT | 主鍵，連接 course(course_id) |
 | 考古題 (exam_text) | VARCHAR(50) | |
 
-### 學年表 (year table)
+### 學年表 (year table) [deprecate]
 
 | 名稱 | 資料型態 | 說明 |
 | --- | --- | --- |
 | Id (year_department) | SERIAL INT | 主鍵 |
 | 學年 (year_year) | SMALLINT | |
 
-### 畢業門檻 (graduation_requirement table)
+### 畢業門檻 (graduation_requirement table) [deprecate]
 
 | 名稱 | 資料型態 | 說明 |
 | --- | --- | --- |
@@ -63,7 +63,7 @@
 | 外系選修 | SMALLINT | |
 | 學年 | INT | 外鍵，連接 year(year_department) |
 
-### 討論表 (discuss table)
+### 討論表 (discuss table) [討論區]
 
 | 名稱 | 資料型態 | 說明 |
 | --- | --- | --- |
@@ -75,14 +75,14 @@
 | 發布時間 (post_time) | TIMESTAMP | |
 | 留言使用者 (discuss_user) | INT | 外鍵，連接 user(user_id) |
 
-### 圖片表 (image table)
+### 圖片表 (image table) [討論版]
 
 | 名稱 | 資料型態 | 說明 |
 | --- | --- | --- |
 | 圖片編號 (image_id) | SERIAL INT | 主鍵 |
 | 圖片網址 (image_url) | VARCHAR(255) | |
 
-### 討論串表 (thread table)
+### 討論串表 (thread table) [討論版]
 
 | 名稱 | 資料型態 | 說明 |
 | --- | --- | --- |
@@ -92,7 +92,7 @@
 | 讚數 (likes) | INT | |
 | 編輯時間 (edit_time) | TIMESTAMP | |
 
-### 留言表 (comment table)
+### 留言表 (comment table) [deprecate]
 
 | 名稱 | 資料型態 | 說明 |
 | --- | --- | --- |
