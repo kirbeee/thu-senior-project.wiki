@@ -11,6 +11,3 @@ Welcome to the thu-senior-project [東海小幫手] wiki!
 ### 現有選課流程
 
 ### 使用此平台後
-// TODO
-https://typeorm.io/
-https://docusaurus.io/docs/installation
