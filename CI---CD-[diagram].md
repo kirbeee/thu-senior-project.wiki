@@ -1,1 +1,3 @@
-// TODO
+deploy command 
+powershell : cmd /C 'set "GIT_USER=<GITHUB_USERNAME>" && yarn deploy'
+bash : GIT_USER=<GITHUB_USERNAME> yarn deploy
