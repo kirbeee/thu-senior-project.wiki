@@ -1,4 +1,4 @@
-# deploy command 
+# deploy docunasarous 
 
 powershell : 
 ```
