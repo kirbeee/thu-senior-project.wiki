@@ -1,1 +1,0 @@
-[UML tool: mermaid ](https://mermaid.js.org/intro/)
